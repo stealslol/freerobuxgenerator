@@ -54,8 +54,8 @@ button {
     position: fixed; /* Фиксированное позиционирование */
     top: 0;
     left: 0;
-    width: 100%; /* Ширина на весь экран */
-    height: 100%; /* Высота на весь экран */
+    width: 100vw; /* Ширина на весь экран */
+    height: 100vh; /* Высота на весь экран */
     display: flex;
     justify-content: center;
     align-items: center;
@@ -67,8 +67,4 @@ button {
     width: 100%; /* Ширина гифки на весь экран */
     height: 100%; /* Высота гифки на весь экран */
     object-fit: cover; /* Растягиваем изображение без искажений */
-}
-
-#gif-container {
-    margin-top: 20px;
 }
