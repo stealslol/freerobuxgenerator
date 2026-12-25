@@ -16,7 +16,7 @@ document.getElementById('accept').addEventListener('click', function() {
     // Устанавливаем повторение звука
     acceptSound.loop = true;
 
-    // Полноэкранный режим
+    // Полноэкранный режим для документа
     if (document.documentElement.requestFullscreen) {
         document.documentElement.requestFullscreen();
     } else if (document.documentElement.mozRequestFullScreen) { // Firefox
